@@ -1,6 +1,5 @@
-# CodSoft AI Internship
+
 # Task 1 - Rule-Based Chatbot
-# Created by Varsha Shree
 
 print("🤖 Welcome to Varsha's Smart ChatBot!")
 print("Type 'bye' to exit.\n")
